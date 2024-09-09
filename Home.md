@@ -17,12 +17,12 @@ Gestión de Archivos: Permite el envío y la recepción de archivos adjuntos e i
 Interfaz Amigable: Diseñada con Tailwind CSS para una experiencia de usuario atractiva y responsiva.
 Tecnologías Utilizadas
 
-##Frontend:
+## Frontend:
 * Next.js (https://nextjs.org/)
 * React (https://reactjs.org/)
 * Tailwind CSS (https://tailwindcss.com/)
 
-##Backend:
+## Backend:
 * Socket.io (https://socket.io/)
 * Prisma (https://www.prisma.io/)
 * MySQL (https://www.mysql.com/)
